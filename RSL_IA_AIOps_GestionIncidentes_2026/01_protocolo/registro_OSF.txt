@@ -1,0 +1,23 @@
+REGISTRO EN OSF – Plantilla "Generalized Systematic Review Registration"
+
+Título: Inteligencia artificial y AIOps en la automatización de la gestión de incidentes de servicios de TI: una revisión sistemática (2019-2026)
+Autores: Verenisse Lucy Cuellar Reyes; Hugo Gabriel Rojas Cuba (Universidad Tecnológica del Perú)
+Tipo de revisión: Revisión sistemática de la literatura (ingeniería de software / sistemas de información)
+Estado: Retrospectivo – búsqueda, selección y extracción ya realizadas; se registra para transparencia.
+
+Pregunta de investigación:
+¿En las organizaciones y equipos de operaciones de TI que gestionan incidentes, cómo influye la implementación de IA, aprendizaje automático y AIOps, en comparación con la gestión manual o basada en reglas, sobre la automatización, el MTTR, la precisión de la clasificación y el cumplimiento de SLA?
+PI1 técnicas y datos; PI2 resultados; PI3 comparación con métodos tradicionales; PI4 contextos y limitaciones.
+
+PICOC: P gestión de incidentes de TI; I IA/ML/AIOps; C gestión manual, reglas, umbrales estáticos, ITSM sin IA; O automatización, MTTR, precisión, SLA, eficiencia; C operaciones de TI 2019–2026.
+
+Fuentes: Scopus y Web of Science Core Collection; bola de nieve hacia atrás y hacia adelante en OpenAlex (3 rondas).
+Estrategia: TITLE-ABS-KEY / TS = (P) AND (I) AND (O). Cadenas completas en 02_busqueda/ecuaciones_por_base.md.
+Criterios: IN1–IN8 / EX1–EX8 (periodo 2019–2026, artículo, Scopus/WoS, Computer Science, inglés/español, pertinencia temática, acceso abierto, estudio primario).
+Selección: cribado por título y resumen y lectura completa por dos revisores; κ de Cohen sobre muestra del 20 %.
+Calidad: instrumento QA1–QA5 (0 / 0,5 / 1); no se usa para excluir, sino para ponderar la certeza (GRADE-CERQual).
+Extracción: matriz identificada por DOI (técnica, datos, dominio, tarea, entorno, comparación, explicabilidad, limitaciones, resultado).
+Síntesis: síntesis narrativa sin metaanálisis (SWiM), taxonomía y matriz de vacíos.
+Desviaciones: reevaluación de IN8 tras la evaluación docente (9 estudios no primarios excluidos); bola de nieve cerrada en la ronda 3 por saturación temática; priorización de fuentes de primer nivel en la ronda 3.
+Datos: https://github.com/Gabo123123/RSL-_Evidencia_FIS.
+Financiamiento: ninguno. Conflictos de interés: ninguno.

@@ -1,0 +1,2312 @@
+TY  - JOUR
+AU  - Notaro, Paolo
+AU  - Cardoso, Jorge
+AU  - Gerndt, Michael
+TI  - A Survey of AIOps Methods for Failure Management
+JO  - ACM Transactions on Intelligent Systems and Technology
+VL  - 12
+IS  - 6
+SP  - 1
+EP  - 45
+PY  - 2021
+DO  - 10.1145/3483424
+UR  - https://doi.org/10.1145/3483424
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [1]
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Lingzhe
+AU  - Jia, Tong
+AU  - Jia, Mengxi
+AU  - Wu, Yifan
+AU  - Liu, Aiwei
+AU  - Yang, Yong
+AU  - Wu, Zhonghai
+AU  - Hu, Xuming
+AU  - Yu, Philip
+AU  - Li, Ying
+TI  - A Survey of AIOps in the Era of Large Language Models
+JO  - ACM Computing Surveys
+VL  - 58
+IS  - 2
+SP  - 1
+EP  - 35
+PY  - 2025
+DO  - 10.1145/3746635
+UR  - https://doi.org/10.1145/3746635
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [2]
+ER  - 
+
+TY  - JOUR
+AU  - Swain, Ajaya K.
+AU  - Garza, Valeria R.
+TI  - Key Factors in Achieving Service Level Agreements (SLA) for Information Technology (IT) Incident Resolution
+JO  - Information Systems Frontiers
+VL  - 25
+IS  - 2
+SP  - 819
+EP  - 834
+PY  - 2023
+DO  - 10.1007/s10796-022-10266-5
+UR  - https://doi.org/10.1007/s10796-022-10266-5
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [3]
+ER  - 
+
+TY  - JOUR
+AU  - Al-Hawari, Feras
+AU  - Barham, Hala
+TI  - A machine learning based help desk system for IT service management
+JO  - Journal of King Saud University - Computer and Information Sciences
+VL  - 33
+IS  - 6
+SP  - 702
+EP  - 718
+PY  - 2021
+DO  - 10.1016/j.jksuci.2019.04.001
+UR  - https://doi.org/10.1016/j.jksuci.2019.04.001
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [4]
+ER  - 
+
+TY  - JOUR
+AU  - Mulvey, David
+AU  - Foh, Chuan Heng
+AU  - Imran, Muhammad Ali
+AU  - Tafazolli, Rahim
+TI  - Cell Fault Management Using Machine Learning Techniques
+JO  - IEEE Access
+VL  - 7
+SP  - 124514
+EP  - 124539
+PY  - 2019
+DO  - 10.1109/ACCESS.2019.2938410
+UR  - https://doi.org/10.1109/ACCESS.2019.2938410
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [5]
+ER  - 
+
+TY  - JOUR
+AU  - Musumeci, Francesco
+AU  - Rottondi, Cristina
+AU  - Corani, Giorgio
+AU  - Shahkarami, Shahin
+AU  - Cugini, Filippo
+AU  - Tornatore, Massimo
+TI  - A Tutorial on Machine Learning for Failure Management in Optical Networks
+JO  - Journal of Lightwave Technology
+VL  - 37
+IS  - 16
+SP  - 4125
+EP  - 4139
+PY  - 2019
+DO  - 10.1109/JLT.2019.2922586
+UR  - https://doi.org/10.1109/JLT.2019.2922586
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [6]
+ER  - 
+
+TY  - JOUR
+AU  - Revina, Aleksandra
+AU  - Buza, Krisztian
+AU  - Meister, Vera G.
+TI  - IT Ticket Classification: The Simpler, the Better
+JO  - IEEE Access
+VL  - 8
+SP  - 193380
+EP  - 193395
+PY  - 2020
+DO  - 10.1109/ACCESS.2020.3032840
+UR  - https://doi.org/10.1109/ACCESS.2020.3032840
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [7]
+ER  - 
+
+TY  - JOUR
+AU  - Mulyati
+AU  - Stiawan, Deris
+AU  - Rahman, Abdul
+AU  - Shakkah, Moh’D Suliman
+AU  - Budiarto, Rahmat
+TI  - Predicting Incident Resolution Time in IT Service Management via Lifecycle Feature Aggregation and Machine Learning
+JO  - Ingénierie des systèmes d information
+VL  - 31
+IS  - 2
+SP  - 511
+EP  - 519
+PY  - 2026
+DO  - 10.18280/isi.310219
+UR  - https://doi.org/10.18280/isi.310219
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [8]
+ER  - 
+
+TY  - JOUR
+AU  - Poghosyan, Arnak
+AU  - Harutyunyan, Ashot
+AU  - Grigoryan, Naira
+AU  - Kushmerick, Nicholas
+TI  - Incident Management for Explainable and Automated Root Cause Analysis in Cloud Data Centers&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;
+JO  - JUCS - Journal of Universal Computer Science
+VL  - 27
+IS  - 11
+SP  - 1152
+EP  - 1173
+PY  - 2021
+DO  - 10.3897/jucs.76608
+UR  - https://doi.org/10.3897/jucs.76608
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [9]
+ER  - 
+
+TY  - JOUR
+AU  - Baghdasaryan, Ashot
+AU  - Bunarjyan, Tigran
+AU  - Poghosyan, Arnak
+AU  - Harutyunyan, Ashot
+AU  - El-Zein, Jad
+TI  - Knowledge retrieval and diagnostics in cloud services with large language models
+JO  - Expert Systems with Applications
+VL  - 255
+SP  - 124736
+PY  - 2024
+DO  - 10.1016/j.eswa.2024.124736
+UR  - https://doi.org/10.1016/j.eswa.2024.124736
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [10]
+ER  - 
+
+TY  - JOUR
+AU  - Xiao, Yifan
+AU  - Li, Shijie
+AU  - Ge, Yuhao
+TI  - RunbookFX: Type- and Effect-Safe LLM Synthesis for Executable Incident Diagnosis and Mitigation
+JO  - Proceedings of the ACM on Programming Languages
+VL  - 10
+IS  - ICFP
+SP  - 66
+EP  - 99
+PY  - 2026
+DO  - 10.1145/3828675
+UR  - https://doi.org/10.1145/3828675
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [11]
+ER  - 
+
+TY  - JOUR
+AU  - Avgerinos, Vasilis
+AU  - Ramantas, Kostas
+AU  - Alonso, Luis
+AU  - Verikoukis, Christos
+TI  - ARM: Autonomous Remediation and Management With LLM Agents for Intent-Driven Control
+JO  - IEEE Internet of Things Journal
+VL  - 13
+IS  - 9
+SP  - 18305
+EP  - 18315
+PY  - 2026
+DO  - 10.1109/JIOT.2025.3648858
+UR  - https://doi.org/10.1109/JIOT.2025.3648858
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [12]
+ER  - 
+
+TY  - JOUR
+AU  - Lyu, Yingzhe
+AU  - Rajbahadur, Gopi Krishnan
+AU  - Lin, Dayi
+AU  - Chen, Boyuan
+AU  - Jiang, Zhen Ming (Jack)
+TI  - Towards a Consistent Interpretation of AIOps Models
+JO  - ACM Transactions on Software Engineering and Methodology
+VL  - 31
+IS  - 1
+SP  - 1
+EP  - 38
+PY  - 2021
+DO  - 10.1145/3488269
+UR  - https://doi.org/10.1145/3488269
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [13]
+ER  - 
+
+TY  - JOUR
+AU  - Lyu, Yingzhe
+AU  - Li, Heng
+AU  - Jiang, Zhen Ming (Jack)
+AU  - Hassan, Ahmed E.
+TI  - On the Model Update Strategies for Supervised Learning in AIOps Solutions
+JO  - ACM Transactions on Software Engineering and Methodology
+VL  - 33
+IS  - 7
+SP  - 1
+EP  - 38
+PY  - 2024
+DO  - 10.1145/3664599
+UR  - https://doi.org/10.1145/3664599
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [14]
+ER  - 
+
+TY  - JOUR
+AU  - Amaya Jave, Luigui Jampierre
+AU  - Querevalú Galán, Roger Alejandro
+AU  - Mendoza de los Santos, Alberto Carlos
+TI  - Inteligencia artificial en la gestión predictiva de incidentes de TI
+JO  - Innovación y Software
+VL  - 5
+IS  - 2
+SP  - 85
+EP  - 103
+PY  - 2024
+DO  - 10.48168/innosoft.s16.a177
+UR  - https://doi.org/10.48168/innosoft.s16.a177
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [15]
+ER  - 
+
+TY  - JOUR
+AU  - Kitchenham, Barbara
+AU  - Brereton, Pearl
+TI  - A systematic review of systematic review process research in software engineering
+JO  - Information and Software Technology
+VL  - 55
+IS  - 12
+SP  - 2049
+EP  - 2075
+PY  - 2013
+DO  - 10.1016/j.infsof.2013.07.010
+UR  - https://doi.org/10.1016/j.infsof.2013.07.010
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [16]
+ER  - 
+
+TY  - JOUR
+AU  - Page, Matthew J
+AU  - McKenzie, Joanne E
+AU  - Bossuyt, Patrick M
+AU  - Boutron, Isabelle
+AU  - Hoffmann, Tammy C
+AU  - Mulrow, Cynthia D
+AU  - Shamseer, Larissa
+AU  - Tetzlaff, Jennifer M
+AU  - Akl, Elie A
+AU  - Brennan, Sue E
+AU  - Chou, Roger
+AU  - Glanville, Julie
+AU  - Grimshaw, Jeremy M
+AU  - Hróbjartsson, Asbjørn
+AU  - Lalu, Manoj M
+AU  - Li, Tianjing
+AU  - Loder, Elizabeth W
+AU  - Mayo-Wilson, Evan
+AU  - McDonald, Steve
+AU  - McGuinness, Luke A
+AU  - Stewart, Lesley A
+AU  - Thomas, James
+AU  - Tricco, Andrea C
+AU  - Welch, Vivian A
+AU  - Whiting, Penny
+AU  - Moher, David
+TI  - The PRISMA 2020 statement: an updated guideline for reporting systematic reviews
+JO  - BMJ
+SP  - n71
+PY  - 2021
+DO  - 10.1136/bmj.n71
+UR  - https://doi.org/10.1136/bmj.n71
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [17]
+ER  - 
+
+TY  - BOOK
+AU  - Petticrew, Mark
+AU  - Roberts, Helen
+TI  - Systematic Reviews in the Social Sciences
+PB  - Wiley
+PY  - 2006
+DO  - 10.1002/9780470754887
+UR  - https://doi.org/10.1002/9780470754887
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [18]
+ER  - 
+
+TY  - CPAPER
+AU  - Wohlin, Claes
+TI  - Guidelines for snowballing in systematic literature studies and a replication in software engineering
+T2  - Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering
+SP  - 1
+EP  - 10
+PY  - 2014
+DO  - 10.1145/2601248.2601268
+UR  - https://doi.org/10.1145/2601248.2601268
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [19]
+ER  - 
+
+TY  - JOUR
+AU  - Landis, J. Richard
+AU  - Koch, Gary G.
+TI  - The Measurement of Observer Agreement for Categorical Data
+JO  - Biometrics
+VL  - 33
+IS  - 1
+SP  - 159
+PY  - 1977
+DO  - 10.2307/2529310
+UR  - https://doi.org/10.2307/2529310
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [20]
+ER  - 
+
+TY  - JOUR
+AU  - Campbell, Mhairi
+AU  - McKenzie, Joanne E
+AU  - Sowden, Amanda
+AU  - Katikireddi, Srinivasa Vittal
+AU  - Brennan, Sue E
+AU  - Ellis, Simon
+AU  - Hartmann-Boyce, Jamie
+AU  - Ryan, Rebecca
+AU  - Shepperd, Sasha
+AU  - Thomas, James
+AU  - Welch, Vivian
+AU  - Thomson, Hilary
+TI  - Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline
+JO  - BMJ
+SP  - l6890
+PY  - 2020
+DO  - 10.1136/bmj.l6890
+UR  - https://doi.org/10.1136/bmj.l6890
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [21]
+ER  - 
+
+TY  - JOUR
+AU  - Mohammed, Bashir
+AU  - Awan, Irfan
+AU  - Ugail, Hassan
+AU  - Younas, Muhammad
+TI  - Failure prediction using machine learning in a virtualised HPC system and application
+JO  - Cluster Computing
+VL  - 22
+IS  - 2
+SP  - 471
+EP  - 485
+PY  - 2019
+DO  - 10.1007/s10586-019-02917-1
+UR  - https://doi.org/10.1007/s10586-019-02917-1
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [22]
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Bo
+AU  - Hua, Qingyi
+AU  - Zhang, Haoming
+AU  - Tan, Xin
+AU  - Nan, Yahui
+AU  - Chen, Rui
+AU  - Shu, Xinfeng
+TI  - Research on anomaly detection and real-time reliability evaluation with the log of cloud platform
+JO  - Alexandria Engineering Journal
+VL  - 61
+IS  - 9
+SP  - 7183
+EP  - 7193
+PY  - 2022
+DO  - 10.1016/j.aej.2021.12.061
+UR  - https://doi.org/10.1016/j.aej.2021.12.061
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [23]
+ER  - 
+
+TY  - JOUR
+AU  - Lee, Yukyung
+AU  - Kim, Jina
+AU  - Kang, Pilsung
+TI  - LAnoBERT: System log anomaly detection based on BERT masked language model
+JO  - Applied Soft Computing
+VL  - 146
+SP  - 110689
+PY  - 2023
+DO  - 10.1016/j.asoc.2023.110689
+UR  - https://doi.org/10.1016/j.asoc.2023.110689
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [24]
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Jian
+AU  - Liu, Fagui
+AU  - Jiang, Jun
+AU  - Zhong, Guoxiang
+AU  - Xu, Dishi
+AU  - Tan, Zhuanglun
+AU  - Shi, Shangsong
+TI  - TraceGra: A trace-based anomaly detection for microservice using graph deep learning
+JO  - Computer Communications
+VL  - 204
+SP  - 109
+EP  - 117
+PY  - 2023
+DO  - 10.1016/j.comcom.2023.03.028
+UR  - https://doi.org/10.1016/j.comcom.2023.03.028
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [25]
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, San
+AU  - Zhou, Shiliang
+AU  - Ma, Yuhang
+AU  - Ding, Qianwen
+AU  - Yang, Chunfang
+AU  - Du, Quanbin
+TI  - LogPDGMoE: Log anomaly detection method based on MoE with parallel dual-noise gating network
+JO  - Information Sciences
+VL  - 748
+SP  - 123498
+PY  - 2026
+DO  - 10.1016/j.ins.2026.123498
+UR  - https://doi.org/10.1016/j.ins.2026.123498
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [26]
+ER  - 
+
+TY  - JOUR
+AU  - Xin, Ruyue
+AU  - Chen, Peng
+AU  - Zhao, Zhiming
+TI  - CausalRCA: Causal inference based precise fine-grained root cause localization for microservice applications
+JO  - Journal of Systems and Software
+VL  - 203
+SP  - 111724
+PY  - 2023
+DO  - 10.1016/j.jss.2023.111724
+UR  - https://doi.org/10.1016/j.jss.2023.111724
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [27]
+ER  - 
+
+TY  - JOUR
+AU  - Panahandeh, Mahsa
+AU  - Hamou-Lhadj, Abdelwahab
+AU  - Hamdaqa, Mohammad
+AU  - Miller, James
+TI  - ServiceAnomaly: An anomaly detection approach in microservices using distributed traces and profiling metrics
+JO  - Journal of Systems and Software
+VL  - 209
+SP  - 111917
+PY  - 2024
+DO  - 10.1016/j.jss.2023.111917
+UR  - https://doi.org/10.1016/j.jss.2023.111917
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [28]
+ER  - 
+
+TY  - JOUR
+AU  - Bhanage, Deepali Arun
+AU  - Pawar, Ambika Vishal
+AU  - Kotecha, Ketan
+AU  - Abraham, Ajith
+TI  - Failure Detection Using Semantic Analysis and Attention-Based Classifier Model for IT Infrastructure Log Data
+JO  - IEEE Access
+VL  - 11
+SP  - 108178
+EP  - 108197
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3319438
+UR  - https://doi.org/10.1109/ACCESS.2023.3319438
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [29]
+ER  - 
+
+TY  - JOUR
+AU  - Mata, Luís
+AU  - Sousa, Marco
+AU  - Vieira, Pedro
+AU  - Queluz, Maria Paula
+AU  - Rodrigues, António
+TI  - On the Use of Spatial Graphs for Performance Degradation Root-Cause Analysis Toward Self-Healing Mobile Networks
+JO  - IEEE Access
+VL  - 12
+SP  - 20490
+EP  - 20508
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3361284
+UR  - https://doi.org/10.1109/ACCESS.2024.3361284
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [30]
+ER  - 
+
+TY  - JOUR
+AU  - Tsubouchi, Yuuki
+AU  - Tsuruta, Hirofumi
+TI  - MetricSifter: Feature Reduction of Multivariate Time Series Data for Efficient Fault Localization in Cloud Applications
+JO  - IEEE Access
+VL  - 12
+SP  - 37398
+EP  - 37417
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3374334
+UR  - https://doi.org/10.1109/ACCESS.2024.3374334
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [31]
+ER  - 
+
+TY  - JOUR
+AU  - Pedroso, Diego Frazatto
+AU  - Almeida, Luís
+AU  - Pulcinelli, Lucas Eduardo Gulka
+AU  - Aisawa, William Akihiro Alves
+AU  - Dutra, Inês
+AU  - Bruschi, Sarita Mazzini
+TI  - Anomaly Detection and Root Cause Analysis in Cloud-Native Environments Using Large Language Models and Bayesian Networks
+JO  - IEEE Access
+VL  - 13
+SP  - 77550
+EP  - 77564
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3565220
+UR  - https://doi.org/10.1109/ACCESS.2025.3565220
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [32]
+ER  - 
+
+TY  - JOUR
+AU  - Jun, Eunji
+AU  - Yim, Junho
+TI  - CHAIN: Long-Context History-Supervised Multivariate Time Series Anomaly Detection
+JO  - IEEE Access
+VL  - 14
+SP  - 129713
+EP  - 129726
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3725308
+UR  - https://doi.org/10.1109/ACCESS.2026.3725308
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [33]
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Zhaowen
+AU  - Zhou, Yong
+AU  - Zhang, YangSiyu
+AU  - Cong, Fengyu
+AU  - Zhou, Dongdong
+AU  - An, Zhijian
+TI  - PA-Rank: A GAN and Reinforcement Learning Powered Framework for Multimetric Anomaly Detection and Causal Diagnosis
+JO  - IEEE Internet of Things Journal
+VL  - 12
+IS  - 14
+SP  - 28889
+EP  - 28898
+PY  - 2025
+DO  - 10.1109/JIOT.2025.3567091
+UR  - https://doi.org/10.1109/JIOT.2025.3567091
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [34]
+ER  - 
+
+TY  - JOUR
+AU  - Mohamed, Mashboob Cheruvakkadu
+AU  - Ambrosone, Renato
+AU  - Masood, Muhammad Umar
+AU  - Malik, Gulmina
+AU  - Straullu, Stefano
+AU  - Nespola, Antonino
+AU  - Bhyri, Sai Kishore
+AU  - Napoli, Antonio
+AU  - Pedro, João
+AU  - Galimberti, Gabriele Maria
+AU  - Wakim, Walid
+AU  - Curri, Vittorio
+TI  - Failure Prediction in Optical Transport Networks Through the Integration of Digital Twins and Deep Learning
+JO  - Journal of Lightwave Technology
+VL  - 44
+IS  - 8
+SP  - 2964
+EP  - 2973
+PY  - 2026
+DO  - 10.1109/JLT.2026.3655186
+UR  - https://doi.org/10.1109/JLT.2026.3655186
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [35]
+ER  - 
+
+TY  - JOUR
+AU  - Kruse, Lars E.
+AU  - Kühl, Sebastian
+AU  - Dochhan, Annika
+AU  - Pachnicke, Stephan
+TI  - Experimental Validation of Machine Learning-Based Joint Failure Management and Quality of Transmission Estimation
+JO  - IEEE Photonics Journal
+VL  - 15
+IS  - 6
+SP  - 1
+EP  - 9
+PY  - 2023
+DO  - 10.1109/JPHOT.2023.3333420
+UR  - https://doi.org/10.1109/JPHOT.2023.3333420
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [36]
+ER  - 
+
+TY  - JOUR
+AU  - Mohamed, Mashboob Cheruvakkadu
+AU  - Ambrosone, Renato
+AU  - Masood, Muhammad Umar
+AU  - Malik, Gulmina
+AU  - Straullu, Stefano
+AU  - Nespola, Antonino
+AU  - Bhyri, Sai Kishore
+AU  - Napoli, Antonio
+AU  - Pedro, João
+AU  - Srivallapanondh, Sasipim
+AU  - Galimberti, Gabriele Maria
+AU  - Wakim, Walid
+AU  - Curri, Vittorio
+TI  - Reinforcement Learning to Enhance Digital Twin-Based EDFA Fault Prediction in Optical Networks
+JO  - IEEE Photonics Technology Letters
+VL  - 38
+IS  - 17
+SP  - 1227
+EP  - 1230
+PY  - 2026
+DO  - 10.1109/LPT.2026.3681516
+UR  - https://doi.org/10.1109/LPT.2026.3681516
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [37]
+ER  - 
+
+TY  - JOUR
+AU  - Paolini, Emilio
+AU  - Valcarenghi, Luca
+TI  - Lightweight Adaptation of Foundation Models for Optical Network Failure Management
+JO  - IEEE Open Journal of the Communications Society
+VL  - 7
+SP  - 2577
+EP  - 2587
+PY  - 2026
+DO  - 10.1109/OJCOMS.2026.3672881
+UR  - https://doi.org/10.1109/OJCOMS.2026.3672881
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [38]
+ER  - 
+
+TY  - JOUR
+AU  - Diamanti, Alessio
+AU  - Vilchez, Jose Manuel Sanchez
+AU  - Secci, Stefano
+TI  - An AI-Empowered Framework for Cross-Layer Softwarized Infrastructure State Assessment
+JO  - IEEE Transactions on Network and Service Management
+VL  - 19
+IS  - 4
+SP  - 4434
+EP  - 4448
+PY  - 2022
+DO  - 10.1109/TNSM.2022.3161872
+UR  - https://doi.org/10.1109/TNSM.2022.3161872
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [39]
+ER  - 
+
+TY  - JOUR
+AU  - Almodovar, Crispin
+AU  - Sabrina, Fariza
+AU  - Karimi, Sarvnaz
+AU  - Azad, Salahuddin
+TI  - LogFiT: Log Anomaly Detection Using Fine-Tuned Language Models
+JO  - IEEE Transactions on Network and Service Management
+VL  - 21
+IS  - 2
+SP  - 1715
+EP  - 1723
+PY  - 2024
+DO  - 10.1109/TNSM.2024.3358730
+UR  - https://doi.org/10.1109/TNSM.2024.3358730
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [40]
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Xiao
+AU  - Wang, Qi
+AU  - Li, Mingyi
+AU  - Yuan, Yuan
+AU  - Xiao, Mengbai
+AU  - Zhuang, Fuzhen
+AU  - Yu, Dongxiao
+TI  - TAMO:Fine-Grained Root Cause Analysis via Tool-Assisted LLM Agent With Multi-Modality Observation Data in Cloud-Native Systems
+JO  - IEEE Transactions on Services Computing
+VL  - 18
+IS  - 6
+SP  - 4221
+EP  - 4233
+PY  - 2025
+DO  - 10.1109/TSC.2025.3629066
+UR  - https://doi.org/10.1109/TSC.2025.3629066
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [41]
+ER  - 
+
+TY  - JOUR
+AU  - Guan, Wei
+AU  - Cao, Jian
+AU  - Qian, Shiyou
+AU  - Gao, Jianqi
+AU  - Ouyang, Chun
+TI  - LogLLM: Log-based Anomaly Detection Using Large Language Models
+JO  - IEEE Transactions on Software Engineering
+SP  - 1
+EP  - 16
+PY  - 2026
+DO  - 10.1109/TSE.2026.3740394
+UR  - https://doi.org/10.1109/TSE.2026.3740394
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [42]
+ER  - 
+
+TY  - JOUR
+AU  - Pham, Luan
+AU  - Ha, Huong
+AU  - Zhang, Hongyu
+TI  - BARO: Robust Root Cause Analysis for Microservices via Multivariate Bayesian Online Change Point Detection
+JO  - Proceedings of the ACM on Software Engineering
+VL  - 1
+IS  - FSE
+SP  - 2214
+EP  - 2237
+PY  - 2024
+DO  - 10.1145/3660805
+UR  - https://doi.org/10.1145/3660805
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [43]
+ER  - 
+
+TY  - JOUR
+AU  - Math, Sa
+AU  - Tam, Prohim
+AU  - Kim, Seokhoon
+TI  - Proactive Network Fault Management for Reliable Subscribed Network Slicing in Software-Defined Mobile Data IoT Services
+JO  - Scientific Programming
+VL  - 2022
+SP  - 1
+EP  - 11
+PY  - 2022
+DO  - 10.1155/2022/8774190
+UR  - https://doi.org/10.1155/2022/8774190
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [44]
+ER  - 
+
+TY  - JOUR
+AU  - Tengku Asmawi, Tengku Nazmi
+AU  - Ismail, Azlan
+AU  - Shen, Jun
+TI  - Cloud failure prediction based on traditional machine learning and deep learning
+JO  - Journal of Cloud Computing
+VL  - 11
+IS  - 1
+SP  - 47
+PY  - 2022
+DO  - 10.1186/s13677-022-00327-0
+UR  - https://doi.org/10.1186/s13677-022-00327-0
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [45]
+ER  - 
+
+TY  - JOUR
+AU  - Roberts, Michaelraj Kingston
+AU  - Shanmugam, Sampath Kumar
+AU  - Al-Razgan, Muna
+AU  - Alfakih, Taha
+TI  - A nature-inspired dual phased fuzzy hybrid algorithm for adaptive self-healing and dynamic energy-aware resource management in cloud computing
+JO  - Journal of Cloud Computing
+VL  - 14
+IS  - 1
+SP  - 62
+PY  - 2025
+DO  - 10.1186/s13677-025-00788-z
+UR  - https://doi.org/10.1186/s13677-025-00788-z
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [46]
+ER  - 
+
+TY  - JOUR
+AU  - Musumeci, Francesco
+AU  - Venkata, Virajit Garbhapu
+AU  - Hirota, Yusuke
+AU  - Awaji, Yoshinari
+AU  - Xu, Sugang
+AU  - Shiraiwa, Masaki
+AU  - Mukherjee, Biswanath
+AU  - Tornatore, Massimo
+TI  - Domain adaptation and transfer learning for failure detection and failure-cause identification in optical networks across different lightpaths [Invited]
+JO  - Journal of Optical Communications and Networking
+VL  - 14
+IS  - 2
+SP  - A91
+PY  - 2022
+DO  - 10.1364/JOCN.438269
+UR  - https://doi.org/10.1364/JOCN.438269
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [47]
+ER  - 
+
+TY  - JOUR
+AU  - Khan, Lareb Zar
+AU  - Pedro, João
+AU  - Costa, Nelson
+AU  - De Marinis, Lorenzo
+AU  - Napoli, Antonio
+AU  - Sambo, Nicola
+TI  - Data augmentation to improve performance of neural networks for failure management in optical networks
+JO  - Journal of Optical Communications and Networking
+VL  - 15
+IS  - 1
+SP  - 57
+PY  - 2023
+DO  - 10.1364/JOCN.472605
+UR  - https://doi.org/10.1364/JOCN.472605
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [48]
+ER  - 
+
+TY  - JOUR
+AU  - Sequeira, D.
+AU  - Ruiz, M.
+AU  - Costa, N.
+AU  - Napoli, A.
+AU  - Pedro, J.
+AU  - Velasco, L.
+TI  - OCATA: a deep-learning-based digital twin for the optical time domain
+JO  - Journal of Optical Communications and Networking
+VL  - 15
+IS  - 2
+SP  - 87
+PY  - 2023
+DO  - 10.1364/JOCN.477341
+UR  - https://doi.org/10.1364/JOCN.477341
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [49]
+ER  - 
+
+TY  - JOUR
+AU  - Silva, Moises Felipe
+AU  - Sgambelluri, Andrea
+AU  - Pacini, Alessandro
+AU  - Paolucci, Francesco
+AU  - Green, Andre
+AU  - Mascarenas, David
+AU  - Valcarenghi, Luca
+TI  - Confidentiality-preserving machine learning algorithms for soft-failure detection in optical communication networks
+JO  - Journal of Optical Communications and Networking
+VL  - 15
+IS  - 8
+SP  - C212
+PY  - 2023
+DO  - 10.1364/JOCN.481690
+UR  - https://doi.org/10.1364/JOCN.481690
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [50]
+ER  - 
+
+TY  - JOUR
+AU  - Devigili, M.
+AU  - Ruiz, M.
+AU  - Costa, N.
+AU  - Castro, C.
+AU  - Napoli, A.
+AU  - Pedro, J.
+AU  - Velasco, L.
+TI  - Applications of the OCATA time domain digital twin: from QoT estimation to failure management
+JO  - Journal of Optical Communications and Networking
+VL  - 16
+IS  - 2
+SP  - 221
+PY  - 2024
+DO  - 10.1364/JOCN.507128
+UR  - https://doi.org/10.1364/JOCN.507128
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [51]
+ER  - 
+
+TY  - JOUR
+AU  - Khan, Lareb Zar
+AU  - Pedro, João
+AU  - Costa, Nelson
+AU  - Sgambelluri, Andrea
+AU  - Napoli, Antonio
+AU  - Sambo, Nicola
+TI  - Model and data-centric machine learning algorithms to address data scarcity for failure identification
+JO  - Journal of Optical Communications and Networking
+VL  - 16
+IS  - 3
+SP  - 369
+PY  - 2024
+DO  - 10.1364/JOCN.511863
+UR  - https://doi.org/10.1364/JOCN.511863
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [52]
+ER  - 
+
+TY  - JOUR
+AU  - Moiz Ali, Yousuf
+AU  - Prilepsky, Jaroslaw E.
+AU  - Sambo, Nicola
+AU  - Pedro, João
+AU  - Hosseini, Mohammad M.
+AU  - Napoli, Antonio
+AU  - Turitsyn, Sergei K.
+AU  - Freire, Pedro
+TI  - From data to decision: a multi-stage framework for class imbalance mitigation in optical network failure analysis
+JO  - Journal of Optical Communications and Networking
+VL  - 18
+IS  - 1
+SP  - 42
+PY  - 2026
+DO  - 10.1364/JOCN.576774
+UR  - https://doi.org/10.1364/JOCN.576774
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [53]
+ER  - 
+
+TY  - JOUR
+AU  - YANG, Jingjing
+AU  - GUO, Yuchun
+AU  - CHEN, Yishuai
+TI  - MicroState: An Anomaly Localization Method in Heterogeneous Microservice Systems
+JO  - IEICE Transactions on Information and Systems
+VL  - E106.D
+IS  - 5
+SP  - 904
+EP  - 912
+PY  - 2023
+DO  - 10.1587/transinf.2022DAP0003
+UR  - https://doi.org/10.1587/transinf.2022DAP0003
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [54]
+ER  - 
+
+TY  - JOUR
+AU  - Kataria, Vipin
+TI  - Intelligent Site Reliability Engineering: A Multi-agent LLM Framework for Automated Incident Analysis and Root Cause Determination
+JO  - International Journal of Intelligent Engineering and Systems
+VL  - 18
+IS  - 11
+SP  - 450
+EP  - 466
+PY  - 2025
+DO  - 10.22266/ijies2025.1231.28
+UR  - https://doi.org/10.22266/ijies2025.1231.28
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [55]
+ER  - 
+
+TY  - JOUR
+AU  - S, Indumathi
+AU  - N, Anitha
+TI  - Predictive and Self-Healing Fault Management in Fog Networks with Reliability Biased Deep Reinforcement Learning
+JO  - International Journal of Intelligent Engineering and Systems
+VL  - 19
+IS  - 7
+SP  - 582
+EP  - 597
+PY  - 2026
+DO  - 10.22266/ijies2026.0731.34
+UR  - https://doi.org/10.22266/ijies2026.0731.34
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [56]
+ER  - 
+
+TY  - JOUR
+AU  - Chhetri, Tek Raj
+AU  - Dehury, Chinmaya Kumar
+AU  - Lind, Artjom
+AU  - Srirama, Satish Narayana
+AU  - Fensel, Anna
+TI  - A Combined System Metrics Approach to Cloud Service Reliability Using Artificial Intelligence
+JO  - Big Data and Cognitive Computing
+VL  - 6
+IS  - 1
+SP  - 26
+PY  - 2022
+DO  - 10.3390/bdcc6010026
+UR  - https://doi.org/10.3390/bdcc6010026
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [57]
+ER  - 
+
+TY  - JOUR
+AU  - Zou, Haodong
+AU  - Zhao, Yichen
+AU  - Chen, Xin
+AU  - Wang, Ling
+AU  - Yu, Jinghang
+AU  - Yuan, Long
+AU  - Jiang, Luokai
+TI  - LLM-Guided Graph Structure Learning for Alert Convergence in AIOps
+JO  - Computers
+VL  - 15
+IS  - 7
+SP  - 412
+PY  - 2026
+DO  - 10.3390/computers15070412
+UR  - https://doi.org/10.3390/computers15070412
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [58]
+ER  - 
+
+TY  - JOUR
+AU  - Mantzakos, Ioannis
+AU  - Mastorocostas, Paris A.
+AU  - Troussas, Christos
+AU  - Mylonas, Phivos
+TI  - Escalation-Aware Agentic RAG for First-Line IT Incident Triage: Learned Abstention, Semantic Grounding Analysis and Human Escalation
+JO  - Computers
+VL  - 15
+IS  - 11
+SP  - 802
+PY  - 2026
+DO  - 10.3390/computers15110802
+UR  - https://doi.org/10.3390/computers15110802
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [59]
+ER  - 
+
+TY  - JOUR
+AU  - Duan, Yunfeng
+AU  - Bao, Haotong
+AU  - Bai, Guotao
+AU  - Wei, Yadong
+AU  - Xue, Kaiwen
+AU  - You, Zhangzheng
+AU  - Zhang, Yuantian
+AU  - Liu, Bin
+AU  - Chen, Jiaxing
+AU  - Wang, Shenhuan
+AU  - Ou, Zhonghong
+TI  - Learning to Diagnose: Meta-Learning for Efficient Adaptation in Few-Shot AIOps Scenarios
+JO  - Electronics
+VL  - 13
+IS  - 11
+SP  - 2102
+PY  - 2024
+DO  - 10.3390/electronics13112102
+UR  - https://doi.org/10.3390/electronics13112102
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [60]
+ER  - 
+
+TY  - JOUR
+AU  - Peralta, Arturo
+AU  - Olivas, José A.
+AU  - Navarro-Illana, Pedro
+AU  - Alvarado, Juan
+TI  - A Hybrid Mathematical Framework for Dynamic Incident Prioritization Using Fuzzy Q-Learning and Text Analytics
+JO  - Mathematics
+VL  - 13
+IS  - 12
+SP  - 1941
+PY  - 2025
+DO  - 10.3390/math13121941
+UR  - https://doi.org/10.3390/math13121941
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [61]
+ER  - 
+
+TY  - JOUR
+AU  - Peralta, Arturo
+AU  - Olivas, José A.
+AU  - Navarro-Illana, Pedro
+TI  - A Fuzzy Logic Framework for Text-Based Incident Prioritization: Mathematical Modeling and Case Study Evaluation
+JO  - Mathematics
+VL  - 13
+IS  - 12
+SP  - 2014
+PY  - 2025
+DO  - 10.3390/math13122014
+UR  - https://doi.org/10.3390/math13122014
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [62]
+ER  - 
+
+TY  - JOUR
+AU  - Zeng, Zhuoqi
+AU  - Zhou, Mengjie
+TI  - ServiceGraph-FM: A Graph-Based Model with Temporal Relational Diffusion for Root-Cause Analysis in Large-Scale Payment Service Systems
+JO  - Mathematics
+VL  - 14
+IS  - 2
+SP  - 236
+PY  - 2026
+DO  - 10.3390/math14020236
+UR  - https://doi.org/10.3390/math14020236
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [63]
+ER  - 
+
+TY  - JOUR
+AU  - Zhao, Yun
+AU  - Zhang, Xiuguo
+AU  - Shang, Zijing
+AU  - Cao, Zhiying
+TI  - A Novel Hybrid Method for KPI Anomaly Detection Based on VAE and SVDD
+JO  - Symmetry
+VL  - 13
+IS  - 11
+SP  - 2104
+PY  - 2021
+DO  - 10.3390/sym13112104
+UR  - https://doi.org/10.3390/sym13112104
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [64]
+ER  - 
+
+TY  - JOUR
+AU  - Gupta, Mridula
+TI  - Autonomous Control Loops for Self-Healing Internet Backbone  Architectures
+JO  - Journal of Internet Services and Information Security
+VL  - 15
+IS  - 3
+SP  - 506
+EP  - 522
+PY  - 2025
+DO  - 10.58346/JISIS.2025.I3.035
+UR  - https://doi.org/10.58346/JISIS.2025.I3.035
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [65]
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Bixian
+AU  - Chen, Yixia
+TI  - Root cause analysis of temporal network faults using echo state networks
+JO  - International Journal of Applied Mathematics and Computer Science
+VL  - 36
+IS  - 1
+SP  - 53
+EP  - 65
+PY  - 2026
+DO  - 10.61822/amcs-2026-0005
+UR  - https://doi.org/10.61822/amcs-2026-0005
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [66]
+ER  - 
+
+TY  - JOUR
+AU  - Gupta, Praveen
+AU  - Sharma, Prajeet
+TI  - Simulation-Based Evaluation of AI-Assisted ITSM Systems: A Comparative Study of Service Performance and Operational Efficiency
+JO  - International Journal of Computer Information Systems and Industrial Management Applications
+VL  - 18
+IS  - 3s
+SP  - 641
+EP  - 655
+PY  - 2026
+DO  - 10.70917/ijcisim-2026-2386
+UR  - https://doi.org/10.70917/ijcisim-2026-2386
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [67]
+ER  - 
+
+TY  - JOUR
+AU  - Pareek, Mahesh
+AU  - Sharma, Vishnu
+AU  - Dayal, Ras Bihari
+TI  - Explainable Hybrid Feature Selection and Stacked Ensemble Learning for Intelligent Incident Prioritization in IT Service Management
+JO  - International Journal of Computer Information Systems and Industrial Management Applications
+VL  - 18
+IS  - 2
+SP  - 289
+EP  - 303
+PY  - 2026
+DO  - 10.70917/ijcisim-2026-2576
+UR  - https://doi.org/10.70917/ijcisim-2026-2576
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [68]
+ER  - 
+
+TY  - JOUR
+AU  - Brandón, Álvaro
+AU  - Solé, Marc
+AU  - Huélamo, Alberto
+AU  - Solans, David
+AU  - Pérez, María S.
+AU  - Muntés-Mulero, Victor
+TI  - Graph-based root cause analysis for service-oriented and microservice architectures
+JO  - Journal of Systems and Software
+VL  - 159
+SP  - 110432
+PY  - 2020
+DO  - 10.1016/j.jss.2019.110432
+UR  - https://doi.org/10.1016/j.jss.2019.110432
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [69]
+ER  - 
+
+TY  - JOUR
+AU  - Kohyarnejadfard, Iman
+AU  - Aloise, Daniel
+AU  - Azhari, Seyed Vahid
+AU  - Dagenais, Michel R.
+TI  - Anomaly detection in microservice environments using distributed tracing data analysis and NLP
+JO  - Journal of Cloud Computing
+VL  - 11
+IS  - 1
+SP  - 25
+PY  - 2022
+DO  - 10.1186/s13677-022-00296-4
+UR  - https://doi.org/10.1186/s13677-022-00296-4
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [70]
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Tingting
+AU  - Qi, Guilin
+AU  - Wu, Tianxing
+TI  - KGroot: A knowledge graph-enhanced method for root cause analysis
+JO  - Expert Systems with Applications
+VL  - 255
+SP  - 124679
+PY  - 2024
+DO  - 10.1016/j.eswa.2024.124679
+UR  - https://doi.org/10.1016/j.eswa.2024.124679
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [71]
+ER  - 
+
+TY  - JOUR
+AU  - Xie, Shuaiyu
+AU  - Wang, Jian
+AU  - He, Hanbin
+AU  - Wang, Zhihao
+AU  - Zhao, Yuqi
+AU  - Zhang, Neng
+AU  - Li, Bing
+TI  - TVDiag: A Task-oriented and View-invariant Failure Diagnosis Framework for Microservice-based Systems with Multimodal Data
+JO  - ACM Transactions on Software Engineering and Methodology
+VL  - 35
+IS  - 2
+SP  - 1
+EP  - 39
+PY  - 2026
+DO  - 10.1145/3734868
+UR  - https://doi.org/10.1145/3734868
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [72]
+ER  - 
+
+TY  - JOUR
+AU  - Zhu, Yuhan
+AU  - Wang, Jian
+AU  - Li, Bing
+AU  - Zhao, Yuqi
+AU  - Zhang, Zekun
+AU  - Xiong, Yiming
+AU  - Chen, Shiping
+TI  - MicroIRC: Instance-level Root Cause Localization for Microservice Systems
+JO  - Journal of Systems and Software
+VL  - 216
+SP  - 112145
+PY  - 2024
+DO  - 10.1016/j.jss.2024.112145
+UR  - https://doi.org/10.1016/j.jss.2024.112145
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [73]
+ER  - 
+
+TY  - JOUR
+AU  - Soldani, Jacopo
+AU  - Forti, Stefano
+AU  - Roveroni, Luca
+AU  - Brogi, Antonio
+TI  - Explaining Microservices' Cascading Failures From Their Logs
+JO  - Software: Practice and Experience
+VL  - 55
+IS  - 5
+SP  - 809
+EP  - 828
+PY  - 2025
+DO  - 10.1002/spe.3400
+UR  - https://doi.org/10.1002/spe.3400
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [74]
+ER  - 
+
+TY  - JOUR
+AU  - Cinque, Marcello
+AU  - Della Corte, Raffaele
+AU  - Pecchia, Antonio
+TI  - Micro2vec: Anomaly detection in microservices systems by mining numeric representations of computer logs
+JO  - Journal of Network and Computer Applications
+VL  - 208
+SP  - 103515
+PY  - 2022
+DO  - 10.1016/j.jnca.2022.103515
+UR  - https://doi.org/10.1016/j.jnca.2022.103515
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [75]
+ER  - 
+
+TY  - JOUR
+AU  - Huang, Xiaosong
+AU  - Liu, Hongyi
+AU  - Wu, Yifan
+AU  - Zhang, Lingzhe
+AU  - Jia, Tong
+AU  - Li, Ying
+AU  - Wu, Zhonghai
+TI  - UDA-RCL: Unsupervised Domain Adaptation for Microservice Root Cause Localization Utilizing Multimodal Data
+JO  - IEEE Transactions on Services Computing
+VL  - 19
+IS  - 2
+SP  - 1661
+EP  - 1672
+PY  - 2026
+DO  - 10.1109/TSC.2025.3646329
+UR  - https://doi.org/10.1109/TSC.2025.3646329
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [76]
+ER  - 
+
+TY  - JOUR
+AU  - Gu, Wenwei
+AU  - Liu, Jinyang
+AU  - Chen, Zhuangbin
+AU  - Zhang, Jianping
+AU  - Su, Yuxin
+AU  - Gu, Jiazhen
+AU  - Feng, Cong
+AU  - Yang, Zengyin
+AU  - Yang, Yongqiang
+AU  - Lyu, Michael R.
+TI  - Identifying Performance Issues in Cloud Service Systems Based on Relational-Temporal Features
+JO  - ACM Transactions on Software Engineering and Methodology
+VL  - 34
+IS  - 3
+SP  - 1
+EP  - 31
+PY  - 2025
+DO  - 10.1145/3702978
+UR  - https://doi.org/10.1145/3702978
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [77]
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Peng
+AU  - Wu, Junsheng
+AU  - He, Hao
+AU  - Yan, Longfei
+AU  - Li, Weigang
+TI  - Topo-MFP: Topology-aware multimodal propagation learning for fault detection and root cause localization in microservice systems
+JO  - Journal of King Saud University Computer and Information Sciences
+VL  - 38
+IS  - 7
+SP  - 780
+PY  - 2026
+DO  - 10.1007/s44443-026-01193-5
+UR  - https://doi.org/10.1007/s44443-026-01193-5
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [78]
+ER  - 
+
+TY  - JOUR
+AU  - Fu, Feng
+AU  - Ding, Hong
+AU  - Qin, Yong
+AU  - Yu, Jian
+AU  - Xu, Dechao
+TI  - Leveraging multi-agent framework for root cause analysis
+JO  - Complex &amp; Intelligent Systems
+VL  - 12
+IS  - 1
+SP  - 4
+PY  - 2025
+DO  - 10.1007/s40747-025-02096-0
+UR  - https://doi.org/10.1007/s40747-025-02096-0
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [79]
+ER  - 
+
+TY  - JOUR
+AU  - Tan, Gou
+AU  - He, Zilong
+AU  - Li, Min
+AU  - Huang, Haiyu
+AU  - Wang, Yilun
+AU  - Chen, Pengfei
+AU  - Casale, Giuliano
+AU  - Zhang, Chuanfu
+TI  - LLMRCA: Multilevel Root Cause Analysis for LLM Applications Using Multimodal Observability Data
+JO  - ACM Transactions on Software Engineering and Methodology
+VL  - 35
+IS  - 12
+SP  - 1
+EP  - 33
+PY  - 2026
+DO  - 10.1145/3806200
+UR  - https://doi.org/10.1145/3806200
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [80]
+ER  - 
+
+TY  - JOUR
+AU  - Ali Zaidi, Syed S.
+AU  - Fraz, Muhammad Moazam
+AU  - Shahzad, Muhammad
+AU  - Khan, Sharifullah
+TI  - A multiapproach generalized framework for automated solution suggestion of support tickets
+JO  - International Journal of Intelligent Systems
+VL  - 37
+IS  - 6
+SP  - 3654
+EP  - 3681
+PY  - 2021
+DO  - 10.1002/int.22701
+UR  - https://doi.org/10.1002/int.22701
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [81]
+ER  - 
+
+TY  - JOUR
+AU  - Schad, Jörg
+AU  - Sambasivan, Rajiv
+AU  - Woodward, Christopher
+TI  - Predicting help desk ticket reassignments with graph convolutional networks
+JO  - Machine Learning with Applications
+VL  - 7
+SP  - 100237
+PY  - 2022
+DO  - 10.1016/j.mlwa.2021.100237
+UR  - https://doi.org/10.1016/j.mlwa.2021.100237
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [82]
+ER  - 
+
+TY  - JOUR
+AU  - Beecher Martins, Samuel António
+AU  - Garrido, Nuno
+AU  - Sebastião, Pedro
+TI  - Port request classification automation through NLP
+JO  - Procedia Computer Science
+VL  - 239
+SP  - 1927
+EP  - 1934
+PY  - 2024
+DO  - 10.1016/j.procs.2024.06.376
+UR  - https://doi.org/10.1016/j.procs.2024.06.376
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [83]
+ER  - 
+
+TY  - JOUR
+AU  - De la Cruz Cabello, Miguel
+AU  - Sales, Tiago Prince
+AU  - Machado, Marcos R.
+TI  - Log anomaly detection in AIOps: A real-world implementation using Large Language Models
+JO  - Systems and Soft Computing
+VL  - 8
+SP  - 200475
+PY  - 2026
+DO  - 10.1016/j.sasc.2026.200475
+UR  - https://doi.org/10.1016/j.sasc.2026.200475
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [84]
+ER  - 
+
+TY  - JOUR
+AU  - Lanciano, Giacomo
+AU  - Andreoli, Remo
+AU  - Cucinotta, Tommaso
+AU  - Bacciu, Davide
+AU  - Passarella, Andrea
+TI  - A 2-Phase Strategy for Intelligent Cloud Operations
+JO  - IEEE Access
+VL  - 11
+SP  - 96841
+EP  - 96853
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3312218
+UR  - https://doi.org/10.1109/ACCESS.2023.3312218
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [85]
+ER  - 
+
+TY  - JOUR
+AU  - Horváth, András
+AU  - Oláh, András
+AU  - Pintér, Attila
+AU  - Siklósi, Bálint
+AU  - Lukács, Gergely
+AU  - Reguly, István Z.
+AU  - Tornai, Kálmán
+AU  - Zsedrovits, Tamás
+AU  - Máthé, Zoltán
+TI  - Anomaly Detection Algorithms for Real-Time Log Data Analysis at Scale
+JO  - IEEE Access
+VL  - 13
+SP  - 136288
+EP  - 136311
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3594469
+UR  - https://doi.org/10.1109/ACCESS.2025.3594469
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [86]
+ER  - 
+
+TY  - JOUR
+AU  - Prasetio, Samudra
+AU  - Wibisono, Gunawan
+TI  - Design and Evaluation of Incident Forecasting Improvement With Deep Learning Toward a Predictive Maintenance Framework in the Contact Center Industry
+JO  - IEEE Access
+VL  - 13
+SP  - 197257
+EP  - 197276
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3630645
+UR  - https://doi.org/10.1109/ACCESS.2025.3630645
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [87]
+ER  - 
+
+TY  - JOUR
+AU  - Issa, Ali
+AU  - Kandil, Nahi
+AU  - Hakem, Nadir
+AU  - Hamou-Lhadj, Abdelwahab
+TI  - TeleGAN-Core: A BiLSTM Dual-Autoencoder GAN for 5G Core Anomaly Detection
+JO  - IEEE Access
+VL  - 14
+SP  - 85917
+EP  - 85939
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3699648
+UR  - https://doi.org/10.1109/ACCESS.2026.3699648
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [88]
+ER  - 
+
+TY  - JOUR
+AU  - Javeed, Mohammed Saad
+AU  - Maua, Jannatul
+AU  - Islam, Rahomotul
+AU  - Ahmed, Mumtahina
+AU  - Mridha, M. F.
+AU  - Hossen, Md. Jakir
+TI  - A Multi-Task Neural Framework for Unified Alert Processing and Incident Prediction in Enterprise IT Systems
+JO  - IEEE Open Journal of the Computer Society
+VL  - 7
+SP  - 264
+EP  - 275
+PY  - 2026
+DO  - 10.1109/OJCS.2026.3651756
+UR  - https://doi.org/10.1109/OJCS.2026.3651756
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [89]
+ER  - 
+
+TY  - JOUR
+AU  - Mohammed, Shady A.
+AU  - Mohammed, Ayse Rumeysa
+AU  - Cote, David
+AU  - Shirmohammadi, Shervin
+TI  - A Machine-Learning-Based Action Recommender for Network Operation Centers
+JO  - IEEE Transactions on Network and Service Management
+VL  - 18
+IS  - 3
+SP  - 2702
+EP  - 2713
+PY  - 2021
+DO  - 10.1109/TNSM.2021.3095463
+UR  - https://doi.org/10.1109/TNSM.2021.3095463
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [90]
+ER  - 
+
+TY  - JOUR
+AU  - Di Cicco, Nicola
+AU  - Ibrahimi, Memedhe
+AU  - Musumeci, Francesco
+AU  - Bruschetta, Federica
+AU  - Milano, Michele
+AU  - Passera, Claudio
+AU  - Tornatore, Massimo
+TI  - Machine Learning for Failure Management in Microwave Networks: A Data-Centric Approach
+JO  - IEEE Transactions on Network and Service Management
+VL  - 21
+IS  - 5
+SP  - 5420
+EP  - 5431
+PY  - 2024
+DO  - 10.1109/TNSM.2024.3406934
+UR  - https://doi.org/10.1109/TNSM.2024.3406934
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [91]
+ER  - 
+
+TY  - JOUR
+AU  - Di Cicco, Nicola
+AU  - Ibrahimi, Memedhe
+AU  - Ayoub, Omran
+AU  - Bruschetta, Federica
+AU  - Milano, Michele
+AU  - Passera, Claudio
+AU  - Musumeci, Francesco
+TI  - ASAP Hardware Failure-Cause Identification in Microwave Networks Using Venn-Abers Predictors
+JO  - IEEE Transactions on Network and Service Management
+VL  - 21
+IS  - 5
+SP  - 5400
+EP  - 5409
+PY  - 2024
+DO  - 10.1109/TNSM.2024.3430052
+UR  - https://doi.org/10.1109/TNSM.2024.3430052
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [92]
+ER  - 
+
+TY  - JOUR
+AU  - Sagbay, Bryan
+AU  - Zhindón, Martín
+AU  - Quevedo, Sebastián
+TI  - Development and Fine-tuning of Large Language Models to Optimize and Automatically Assign Cases at the Service Desk
+JO  - Intelligenza Artificiale: The international journal of the AIxIA
+SP  - 17248035251326656
+PY  - 2025
+DO  - 10.1177/17248035251326656
+UR  - https://doi.org/10.1177/17248035251326656
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [93]
+ER  - 
+
+TY  - JOUR
+AU  - Gómez-Jaramillo, Paola Andrea
+AU  - González-Echavarría, Favián
+AU  - Pérez-Rave, Jorge Iván
+TI  - Modelo de Clasificación de Incidentes Tecnológicos desde un Enfoque de Aprendizaje Automático en Servicios de Seguros
+JO  - DYNA
+VL  - 89
+IS  - 221
+SP  - 161
+EP  - 167
+PY  - 2022
+DO  - 10.15446/dyna.v89n221.100070
+UR  - https://doi.org/10.15446/dyna.v89n221.100070
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [94]
+ER  - 
+
+TY  - JOUR
+AU  - Iparraguirre-Villanueva, Orlando
+AU  - Obregon-Palomino, Luz
+AU  - Pujay-Iglesias, Wilson
+AU  - Cabanillas-Carbonell, Michael
+TI  - Agente inteligente para la gestión de incidencias
+JO  - RISTI - Revista Ibérica de Sistemas e Tecnologias de Informação
+IS  - 51
+SP  - 99
+EP  - 115
+PY  - 2023
+DO  - 10.17013/risti.51.99-115
+UR  - https://doi.org/10.17013/risti.51.99-115
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [95]
+ER  - 
+
+TY  - JOUR
+AU  - Paramesh, S P
+TI  - IT HELP DESK INCIDENT CLASSIFICATION USING CLASSIFIER ENSEMBLES
+JO  - ICTACT Journal on Soft Computing
+VL  - 9
+IS  - 4
+SP  - 1980
+EP  - 1987
+PY  - 2019
+DO  - 10.21917/ijsc.2019.0276
+UR  - https://doi.org/10.21917/ijsc.2019.0276
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [96]
+ER  - 
+
+TY  - JOUR
+AU  - Tolciu, Dumitru-Tudor
+AU  - Sacarea, Christian
+AU  - Matei, Cristian
+TI  - Analysis of Patterns and Similarities in Service Tickets using Natural Language Processing
+JO  - Journal of Communications Software and Systems
+VL  - 17
+IS  - 1
+SP  - 29
+EP  - 35
+PY  - 2021
+DO  - 10.24138/jcomss.v17i1.1024
+UR  - https://doi.org/10.24138/jcomss.v17i1.1024
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [97]
+ER  - 
+
+TY  - JOUR
+AU  - Yu, Mingguang
+AU  - Zhang, Xia
+TI  - AlertInsight: Mining Multiple Correlation For Alert Reduction
+JO  - Computer Systems Science and Engineering
+VL  - 46
+IS  - 2
+SP  - 2447
+EP  - 2469
+PY  - 2023
+DO  - 10.32604/csse.2023.037506
+UR  - https://doi.org/10.32604/csse.2023.037506
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [98]
+ER  - 
+
+TY  - JOUR
+AU  - Hadi, R.
+AU  - Girsang, A. S.
+TI  - Root Cause Analysis for IT Incident using Artificial  Neural Network (ANN)
+JO  - Journal of System and Management Sciences
+VL  - 13
+IS  - 1
+SP  - 344
+EP  - 361
+PY  - 2023
+DO  - 10.33168/JSMS.2023.0119
+UR  - https://doi.org/10.33168/JSMS.2023.0119
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [99]
+ER  - 
+
+TY  - JOUR
+AU  - Li, Min
+AU  - Yang, Mengyuan
+AU  - Chen, Pengfei
+TI  - Alarm reduction and root cause inference based on association mining in communication network
+JO  - Frontiers in Computer Science
+VL  - 5
+SP  - 1211739
+PY  - 2023
+DO  - 10.3389/fcomp.2023.1211739
+UR  - https://doi.org/10.3389/fcomp.2023.1211739
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [100]
+ER  - 
+
+TY  - JOUR
+AU  - Dima, Alexandru
+AU  - Mihăilescu, Maria-Elena
+AU  - Mihai, Darius
+AU  - Carabaș, Mihai
+AU  - Dascalu, Mihai
+TI  - FroLineR: Front-Line Response with Retrieval-Augmented Prompt-Engineered Reply Generation for IT Help Desks
+JO  - AI
+VL  - 7
+IS  - 8
+SP  - 317
+PY  - 2026
+DO  - 10.3390/ai7080317
+UR  - https://doi.org/10.3390/ai7080317
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [101]
+ER  - 
+
+TY  - JOUR
+AU  - Bahaa, Amr
+AU  - Shehata, Mohamed
+AU  - Gasser, Safa M.
+AU  - El-Mahallawy, Mohamed S.
+TI  - Call Failure Prediction in IP Multimedia Subsystem (IMS) Networks
+JO  - Applied Sciences
+VL  - 12
+IS  - 16
+SP  - 8378
+PY  - 2022
+DO  - 10.3390/app12168378
+UR  - https://doi.org/10.3390/app12168378
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [102]
+ER  - 
+
+TY  - JOUR
+AU  - Ahmed, Salman
+AU  - Singh, Muskaan
+AU  - Doherty, Brendan
+AU  - Ramlan, Effirul
+AU  - Harkin, Kathryn
+AU  - Bucholc, Magda
+AU  - Coyle, Damien
+TI  - An Empirical Analysis of State-of-Art Classification Models in an IT Incident Severity Prediction Framework
+JO  - Applied Sciences
+VL  - 13
+IS  - 6
+SP  - 3843
+PY  - 2023
+DO  - 10.3390/app13063843
+UR  - https://doi.org/10.3390/app13063843
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [103]
+ER  - 
+
+TY  - JOUR
+AU  - Pfuño Alccahuamani, Luis Alberto
+AU  - Meza Bautista, Anthony
+AU  - Rojas, Hesmeralda
+TI  - Hybrid Web Architecture with AI and Mobile Notifications to Optimize Incident Management in the Public Sector
+JO  - Computers
+VL  - 15
+IS  - 1
+SP  - 47
+PY  - 2026
+DO  - 10.3390/computers15010047
+UR  - https://doi.org/10.3390/computers15010047
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [104]
+ER  - 
+
+TY  - JOUR
+AU  - Zha, Junjie
+AU  - Shan, Xinwen
+AU  - Lu, Jiaxin
+AU  - Zhu, Jiajia
+AU  - Liu, Zihan
+TI  - Leveraging Large Language Models for Efficient Alert Aggregation in AIOPs
+JO  - Electronics
+VL  - 13
+IS  - 22
+SP  - 4425
+PY  - 2024
+DO  - 10.3390/electronics13224425
+UR  - https://doi.org/10.3390/electronics13224425
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [105]
+ER  - 
+
+TY  - JOUR
+AU  - Fedushko, Solomia
+AU  - Ustyianovych, Taras
+AU  - Gregus, Michal
+TI  - Real-Time High-Load Infrastructure Transaction Status Output Prediction Using Operational Intelligence and Big Data Technologies
+JO  - Electronics
+VL  - 9
+IS  - 4
+SP  - 668
+PY  - 2020
+DO  - 10.3390/electronics9040668
+UR  - https://doi.org/10.3390/electronics9040668
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [106]
+ER  - 
+
+TY  - JOUR
+AU  - Peralta, Arturo
+AU  - Olivas, José A.
+AU  - Romero, Francisco P.
+AU  - Navarro-Illana, Pedro
+TI  - Intelligent Incident Management Leveraging Artificial Intelligence, Knowledge Engineering, and Mathematical Models in Enterprise Operations
+JO  - Mathematics
+VL  - 13
+IS  - 7
+SP  - 1055
+PY  - 2025
+DO  - 10.3390/math13071055
+UR  - https://doi.org/10.3390/math13071055
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [107]
+ER  - 
+
+TY  - JOUR
+AU  - Fortes, Sergio
+AU  - Muñoz, Pablo
+AU  - Serrano, Inmaculada
+AU  - Barco, Raquel
+TI  - Transform-Based Multiresolution Decomposition for Degradation Detection in Cellular Networks
+JO  - Sensors
+VL  - 20
+IS  - 19
+SP  - 5645
+PY  - 2020
+DO  - 10.3390/s20195645
+UR  - https://doi.org/10.3390/s20195645
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [108]
+ER  - 
+
+TY  - JOUR
+AU  - Poghosyan, Arnak
+AU  - Harutyunyan, Ashot
+AU  - Grigoryan, Naira
+AU  - Pang, Clement
+AU  - Oganesyan, George
+AU  - Ghazaryan, Sirak
+AU  - Hovhannisyan, Narek
+TI  - An Enterprise Time Series Forecasting System for Cloud Applications Using Transfer Learning
+JO  - Sensors
+VL  - 21
+IS  - 5
+SP  - 1590
+PY  - 2021
+DO  - 10.3390/s21051590
+UR  - https://doi.org/10.3390/s21051590
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [109]
+ER  - 
+
+TY  - JOUR
+AU  - Espinosa-Luna, Bruno Hiroshi
+AU  - Castillo-Oliva, Johann
+AU  - García-Gutiérrez, Willy Francisco
+AU  - Mendoza-de-los-Santos, Alberto Carlos
+TI  - Systems monitoring platform integrating artificial intelligence for incident response in servers
+JO  - Revista Científica de Sistemas e Informática
+VL  - 5
+IS  - 2
+SP  - e811
+PY  - 2025
+DO  - 10.51252/rcsi.v5i2.811
+UR  - https://doi.org/10.51252/rcsi.v5i2.811
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [110]
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, Shenglin
+AU  - Jin, Pengxiang
+AU  - Lin, Zihan
+AU  - Sun, Yongqian
+AU  - Zhang, Bicheng
+AU  - Xia, Sibo
+AU  - Li, Zhengdan
+AU  - Zhong, Zhenyu
+AU  - Ma, Minghua
+AU  - Jin, Wa
+AU  - Zhang, Dai
+AU  - Zhu, Zhenyu
+AU  - Pei, Dan
+TI  - Robust Failure Diagnosis of Microservice System Through Multimodal Data
+JO  - IEEE Transactions on Services Computing
+VL  - 16
+IS  - 6
+SP  - 3851
+EP  - 3864
+PY  - 2023
+DO  - 10.1109/TSC.2023.3290018
+UR  - https://doi.org/10.1109/TSC.2023.3290018
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [111]
+ER  - 
+
+TY  - JOUR
+AU  - Gu, Wenwei
+AU  - Zhong, Renyi
+AU  - Yu, Guangba
+AU  - Sun, Xinying
+AU  - Liu, Jinyang
+AU  - Huo, Yintong
+AU  - Chen, Zhuangbin
+AU  - Zhang, Jianping
+AU  - Gu, Jiazhen
+AU  - Yang, Yongqiang
+AU  - Lyu, Michael R.
+TI  - KPIRoot+: An efficient integrated framework for anomaly detection and root cause analysis in large-scale cloud systems
+JO  - Empirical Software Engineering
+VL  - 31
+IS  - 2
+SP  - 28
+PY  - 2026
+DO  - 10.1007/s10664-025-10769-0
+UR  - https://doi.org/10.1007/s10664-025-10769-0
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [112]
+ER  - 
+
+TY  - JOUR
+AU  - Bruni, Renato
+AU  - Bianchi, Gianpiero
+AU  - Papa, Pasquale
+TI  - Hyperparameter Black-Box Optimization to Improve the Automatic Classification of Support Tickets
+JO  - Algorithms
+VL  - 16
+IS  - 1
+SP  - 46
+PY  - 2023
+DO  - 10.3390/a16010046
+UR  - https://doi.org/10.3390/a16010046
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [113]
+ER  - 
+
+TY  - JOUR
+AU  - Liu, Junlin
+AU  - Yao, Mengyu
+AU  - Li, Shaofei
+AU  - Yang, Dingyu
+AU  - Wu, Zheshun
+AU  - Qu, Xiaojun
+AU  - Zhang, Ziqi
+AU  - Li, Ding
+AU  - Guo, Yao
+AU  - Chen, Xiangqun
+TI  - Not All Exceptions Are Created Equal: Triaging Error Logs in Real-World Enterprises
+JO  - ACM Transactions on Software Engineering and Methodology
+VL  - 34
+IS  - 8
+SP  - 1
+EP  - 28
+PY  - 2025
+DO  - 10.1145/3721126
+UR  - https://doi.org/10.1145/3721126
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [114]
+ER  - 
+
+TY  - JOUR
+AU  - Panahandeh, Mahsa
+AU  - Ezzati Jivan, Naser
+AU  - Hamou-Lhadj, Abdelwahab
+AU  - Miller, James
+TI  - CARE: Context Aware Root Cause Identification Using Distributed Traces and Profiling Metrics
+JO  - IEEE Transactions on Software Engineering
+VL  - 52
+IS  - 2
+SP  - 691
+EP  - 715
+PY  - 2026
+DO  - 10.1109/TSE.2025.3645143
+UR  - https://doi.org/10.1109/TSE.2025.3645143
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [115]
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Yuqian
+AU  - Yang, Shusen
+AU  - Zhao, Cong
+AU  - Xu, Zongben
+TI  - TelOps: AI-Driven Operations and Maintenance for Telecommunication Networks
+JO  - IEEE Communications Magazine
+VL  - 62
+IS  - 4
+SP  - 104
+EP  - 110
+PY  - 2024
+DO  - 10.1109/MCOM.003.2300055
+UR  - https://doi.org/10.1109/MCOM.003.2300055
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [116]
+ER  - 
+
+TY  - JOUR
+AU  - Sirigiri, Karthik
+TI  - AI IN DEVOPS: A FRAMEWORK FOR PREDICTIVE MAINTENANCE AND AUTOMATED ISSUE RESOLUTION
+JO  - International Journal of Applied Mathematics
+VL  - 38
+IS  - 2s
+SP  - 280
+EP  - 293
+PY  - 2025
+DO  - 10.12732/ijam.v38i2s.83
+UR  - https://doi.org/10.12732/ijam.v38i2s.83
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [117]
+ER  - 
+
+TY  - JOUR
+AU  - Minkevics, Vladislavs
+AU  - Grabis, Jānis
+TI  - A capability-driven automated cybersecurity monitoring and response system
+JO  - Frontiers in Computer Science
+VL  - 7
+SP  - 1692263
+PY  - 2025
+DO  - 10.3389/fcomp.2025.1692263
+UR  - https://doi.org/10.3389/fcomp.2025.1692263
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [118]
+ER  - 
+
+TY  - JOUR
+AU  - Zota, Răzvan Daniel
+AU  - Bărbulescu, Corneliu
+AU  - Constantinescu, Radu
+TI  - A Practical Approach to Defining a Framework for Developing an Agentic AIOps System
+JO  - Electronics
+VL  - 14
+IS  - 9
+SP  - 1775
+PY  - 2025
+DO  - 10.3390/electronics14091775
+UR  - https://doi.org/10.3390/electronics14091775
+KW  - RSL-ATI4
+KW  - Corpus RSL
+N1  - ATI4 ref. [119]
+ER  - 
+
+TY  - JOUR
+AU  - Lewin, Simon
+AU  - Booth, Andrew
+AU  - Glenton, Claire
+AU  - Munthe-Kaas, Heather
+AU  - Rashidian, Arash
+AU  - Wainwright, Megan
+AU  - Bohren, Meghan A.
+AU  - Tunçalp, Özge
+AU  - Colvin, Christopher J.
+AU  - Garside, Ruth
+AU  - Carlsen, Benedicte
+AU  - Langlois, Etienne V.
+AU  - Noyes, Jane
+TI  - Applying GRADE-CERQual to qualitative evidence synthesis findings: introduction to the series
+JO  - Implementation Science
+VL  - 13
+IS  - S1
+SP  - 2
+PY  - 2018
+DO  - 10.1186/s13012-017-0688-3
+UR  - https://doi.org/10.1186/s13012-017-0688-3
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [120]
+ER  - 
+
+TY  - JOUR
+AU  - Ampatzoglou, Apostolos
+AU  - Bibi, Stamatia
+AU  - Avgeriou, Paris
+AU  - Verbeek, Marijn
+AU  - Chatzigeorgiou, Alexander
+TI  - Identifying, categorizing and mitigating threats to validity in software engineering secondary studies
+JO  - Information and Software Technology
+VL  - 106
+SP  - 201
+EP  - 230
+PY  - 2019
+DO  - 10.1016/j.infsof.2018.10.006
+UR  - https://doi.org/10.1016/j.infsof.2018.10.006
+KW  - RSL-ATI4
+KW  - Metodologia/revision previa
+N1  - ATI4 ref. [121]
+ER  - 
